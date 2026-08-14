@@ -3,6 +3,7 @@ I am in the early stages of building a startup. I will launch with a **QR orderi
 ## Skills and Areas of Interest
 
 - Automation.
+- Integration.
 - Performance.
 - Intuitive GUI and click minimisation.
 - Highly portable, POSIX-compliant shell scripting with a focus on precision and performance.
