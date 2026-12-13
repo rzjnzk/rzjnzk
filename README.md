@@ -33,3 +33,7 @@ rzjnzk/unsorted, rzjnzk/minecraft-server-vanilla, rzjnzk/github-stats-transparen
 ![Activity Graph](https://raw.githubusercontent.com/rzjnzk/rzjnzk/output/activity-graph.svg)
 
 ## Credly Badges
+
+[![LFD102](https://images.credly.com/size/340x340/images/your-badge-image.png)](https://www.credly.com/badges/254ae730-a7ac-4298-80f3-7ccf37b5415b)
+
+[![LFD102](https://credly-readme-stats.onrender.com/api/badge?badge_id=254ae730-a7ac-4298-80f3-7ccf37b5415b)](https://www.credly.com/badges/254ae730-a7ac-4298-80f3-7ccf37b5415b)
