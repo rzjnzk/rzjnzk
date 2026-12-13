@@ -1,0 +1,37 @@
+name: activity-graph
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: activity-graph
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Render the graph from public data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate-activity-graph.mjs "${RUNNER_TEMP}/activity-graph.svg"
+
+      - name: Publish the graph to the output branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git checkout --orphan output
+          git rm -rf --quiet .
+          cp "${RUNNER_TEMP}/activity-graph.svg" activity-graph.svg
+          git add activity-graph.svg
+          git commit --quiet -m 'Update activity graph'
+          git push --force origin output

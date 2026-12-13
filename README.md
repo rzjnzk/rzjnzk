@@ -30,4 +30,4 @@ rzjnzk/unsorted, rzjnzk/minecraft-server-vanilla, rzjnzk/github-stats-transparen
 
 ## Public Contribution Statistics
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=rzjnzk&theme=github-compact)
+![Activity Graph](https://raw.githubusercontent.com/rzjnzk/rzjnzk/output/activity-graph.svg)
