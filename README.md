@@ -31,3 +31,7 @@ rzjnzk/unsorted, rzjnzk/minecraft-server-vanilla, rzjnzk/github-stats-transparen
 ## Public Contribution Statistics
 
 ![Activity Graph](https://raw.githubusercontent.com/rzjnzk/rzjnzk/output/activity-graph.svg)
+
+## Credly Badges
+
+<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="254ae730-a7ac-4298-80f3-7ccf37b5415b" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
