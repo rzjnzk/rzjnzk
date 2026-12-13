@@ -37,4 +37,5 @@ rzjnzk/unsorted, rzjnzk/minecraft-server-vanilla, rzjnzk/github-stats-transparen
 <!-- To add a badge, add another <a> line inside the <p>. Badges sit side by side and wrap onto the next line when they run out of room. -->
 <p>
 <a href="https://www.credly.com/badges/254ae730-a7ac-4298-80f3-7ccf37b5415b/public_url"><img src="https://images.credly.com/size/340x340/images/e99e035b-06c9-4a97-b96e-2cad2756180c/blob" alt="LFD102: A Beginner's Guide to Open Source Software Development" title="LFD102: A Beginner's Guide to Open Source Software Development" width="150"></a>
+<a href="https://www.credly.com/badges/c6336e84-9d55-465e-a457-5fe5e0d3c053/public_url"><img src="https://images.credly.com/size/340x340/images/97a95d07-04c3-4afb-952a-6bcf46ddb87e/blob" alt="LFS101: Introduction to Linux" title="LFS101: Introduction to Linux" width="150"></a>
 </p>
