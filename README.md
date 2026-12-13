@@ -38,6 +38,7 @@ rzjnzk/unsorted, rzjnzk/minecraft-server-vanilla, rzjnzk/github-stats-transparen
 <p>
 <a href="https://www.credly.com/badges/254ae730-a7ac-4298-80f3-7ccf37b5415b/public_url"><img src="https://images.credly.com/size/340x340/images/e99e035b-06c9-4a97-b96e-2cad2756180c/blob" alt="LFD102: A Beginner's Guide to Open Source Software Development" title="LFD102: A Beginner's Guide to Open Source Software Development" width="150"></a>
 <a href="https://www.credly.com/badges/c6336e84-9d55-465e-a457-5fe5e0d3c053/public_url"><img src="https://images.credly.com/size/340x340/images/97a95d07-04c3-4afb-952a-6bcf46ddb87e/blob" alt="LFS101: Introduction to Linux" title="LFS101: Introduction to Linux" width="150"></a>
+<a href="https://www.credly.com/badges/60c49f1d-bb9c-4035-b5f0-789743722ba8/public_url"><img src="https://images.credly.com/size/340x340/images/e79f9317-b3f7-4b57-a859-f24d5f25fe36/blob" alt="LFC108: Cybersecurity Essentials" title="LFC108: Cybersecurity Essentials" width="150"></a>
 </p>
 
 ## Holopin Badges
