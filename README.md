@@ -41,7 +41,6 @@ rzjnzk/unsorted, rzjnzk/minecraft-server-vanilla, rzjnzk/github-stats-transparen
 <a href="https://www.credly.com/badges/60c49f1d-bb9c-4035-b5f0-789743722ba8/public_url"><img src="https://images.credly.com/size/340x340/images/e79f9317-b3f7-4b57-a859-f24d5f25fe36/blob" alt="LFC108: Cybersecurity Essentials" title="LFC108: Cybersecurity Essentials" width="150"></a>
 </p>
 
-<details>
-<summary>Holopin Badges</summary>
+## Holopin Badges
+
  [![An image of @rzjnzk's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/rzjnzk)](https://holopin.io/@rzjnzk)
-</details>
