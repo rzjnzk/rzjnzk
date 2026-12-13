@@ -10,7 +10,7 @@ I am in the early stages of building a startup. I will launch with a **QR orderi
 - Full-stack application development with React and Express.js.
 
 ## Public and Private Contribution Statistics
-https://github.com/rzjnzk
+
 <!-- ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rzjnzk) -->
 <!-- ![Most Used Languages in Public Repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=rzjnzk) -->
 <!--
