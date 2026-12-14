@@ -34,6 +34,8 @@ rzjnzk/unsorted, rzjnzk/minecraft-server-vanilla, rzjnzk/github-stats-transparen
 
 ## Credly Badges
 
+> Many of the badges below represent the completion of courses taken solely for the purpose of attaining their Credly badge; as such, the attainment date of each does not necessarily reflect the date I gained the skills and knowledge certified by each badge. These badges should not be considered a reflection of the full scope or depth of my skills and knowledge. They do, however, certify that I have at least the skills and knowledge covered by each course.
+
 <!-- To add a badge, add another <a> line inside the <p>. Badges sit side by side and wrap onto the next line when they run out of room. -->
 <p>
     <a href="https://www.credly.com/badges/60c49f1d-bb9c-4035-b5f0-789743722ba8/public_url"><img src="https://images.credly.com/size/340x340/images/e79f9317-b3f7-4b57-a859-f24d5f25fe36/blob" alt="LFC108: Cybersecurity Essentials" title="LFC108: Cybersecurity Essentials" width="150" hspace="4" vspace="4"></a>
