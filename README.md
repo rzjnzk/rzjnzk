@@ -5,6 +5,7 @@ I am building a startup. I will launch with a **QR ordering app** designed for h
 - Automation.
 - Integration.
 - Performance.
+- Security, encryption, and privacy.
 - Intuitive GUI and click minimisation.
 - Highly portable, POSIX-compliant shell scripting with a focus on precision and performance.
 - Full-stack application development with React and Express.js.
